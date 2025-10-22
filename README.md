@@ -2,6 +2,7 @@
 
 A lightweight WordPress plugin that integrates **Flaticon UIcons** directly into **Elementor** and the entire WordPress environment — including Classic Editor, Gutenberg, navigation menus, and widgets.
 
+<img width="3420" height="2430" alt="image" src="https://github.com/user-attachments/assets/554099d1-68a6-4089-8619-5d0dadfcdaec" />
 
 ---
 
